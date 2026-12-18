@@ -6,7 +6,7 @@ const connectDB = require("../db/config")
 const { PORT } = require("../helpers/env-var")
 
 const authRoute = require("../routes/auth")
-const articleRoute = require("../routes/article")
+const projectRoute = require("../routes/project")
 const jobRoute = require("../routes/job")
 const userRoute = require("../routes/user")
 
@@ -37,7 +37,7 @@ class Server {
    #routes(){
       this.app.use( "/api/auth", authRoute )
 
-      this.app.use( "/api/articles", articleRoute )
+      this.app.use( "/api/project", projectRoute )
 
       this.app.use( "/api/jobs", jobRoute )
 
